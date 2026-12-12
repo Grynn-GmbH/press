@@ -1,8 +1,6 @@
 module mariadb_binlog_indexer
 
-go 1.24
-
-toolchain go1.24.3
+go 1.25
 
 require (
 	github.com/marcboeker/go-duckdb/v2 v2.2.0
@@ -42,7 +40,7 @@ require (
 	github.com/golang/glog v1.2.4 // indirect
 	github.com/google/flatbuffers v25.1.24+incompatible // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/klauspost/compress v1.17.11 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.9 // indirect
 	github.com/marcboeker/go-duckdb/arrowmapping v0.0.7 // indirect
 	github.com/marcboeker/go-duckdb/mapping v0.0.7 // indirect
