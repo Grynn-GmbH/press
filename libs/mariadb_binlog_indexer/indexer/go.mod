@@ -1,8 +1,6 @@
 module mariadb_binlog_indexer
 
-go 1.24
-
-toolchain go1.24.3
+go 1.25
 
 require (
 	github.com/marcboeker/go-duckdb/v2 v2.2.0
@@ -15,7 +13,7 @@ require (
 	filippo.io/edwards25519 v1.1.0 // indirect
 	github.com/Masterminds/semver v1.5.0 // indirect
 	github.com/apache/arrow/go/arrow v0.0.0-20200730104253-651201b0f516 // indirect
-	github.com/apache/thrift v0.21.0 // indirect
+	github.com/apache/thrift v0.24.0 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/pingcap/errors v0.11.5-0.20240311024730-e056997136bb // indirect
 	github.com/pingcap/log v1.1.1-0.20230317032135-a0d097d16e22 // indirect
